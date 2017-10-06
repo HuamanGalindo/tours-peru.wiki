@@ -9,6 +9,7 @@
  1. En primer lugar se deberá implementar la lógica de negocio y el flujo en donde vamos a trabajar
 
  2. implementaremos los interfaces de las zonas turísticas de nuestro país
+![cusco](http://www.hdnicewallpapers.com/Walls/Normal/Nature%20and%20Landscape/Beautiful_Nature_HD_Desktop_Background_Wallpaper_for_Laptop.jpg)
  
  3.  Definir con que patrón de diseño vamos a trabajaremos 
 
@@ -33,6 +34,6 @@
 **Español** ,
 **Ingles** y 
 **Frances**
-![cusco](http://www.hdnicewallpapers.com/Walls/Normal/Nature%20and%20Landscape/Beautiful_Nature_HD_Desktop_Background_Wallpaper_for_Laptop.jpg)
+
 ----
 
