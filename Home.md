@@ -1,3 +1,6 @@
+
+----
+
 # Bienvenido al sistemas de tours peru
 
 
@@ -27,6 +30,9 @@
 
 4. Definir que idiomas estaran disponible en la app
 
- 
+**Español** ,
+**Ingles** y 
+**Frances**
 
+----
 
