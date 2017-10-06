@@ -1,0 +1,32 @@
+# Bienvenido al sistemas de tours peru
+
+
+## Implementación del proyecto
+
+ 1. En primer lugar se deberá implementar la lógica de negocio y el flujo en donde vamos a trabajar
+
+ 2. implementaremos los interfaces de las zonas turísticas de nuestro país
+ 
+ 3.  Definir con que patrón de diseño vamos a trabajaremos 
+
+    **Patrones de creación** 
+
+ encargados de abstraer el proceso de creación de nuevas instancias de nuestra clase. 
+
+  ** Patrones estructurales** 
+
+  que se ocupan de como combinar clases y objetos para formar estructuras mas grandes.
+
+** Patrones de comportamiento**
+
+ los cuales no solo se encargan de describir patrones de clases y objetos, sino también la comunicación entre ambos.
+
+**Patrón Builder** ,
+**Patrón Singleton** ,
+**Patrón Factory Method**
+
+4. Definir que idiomas estaran disponible en la app
+
+ 
+
+
