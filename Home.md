@@ -35,5 +35,9 @@
 **Ingles** y 
 **Frances**
 
-----
+---
+5. define la imagenes de los lugares turisticos
+ - establecer la imagens destro de un scroll
+ - disponga el evento onclick
+
 
